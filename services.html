@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bill Agalla | Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root { --primary: #ff6b00; --secondary: #1a1a2e; --light: #f8f9fa; --dark: #0f0f1e; --whatsapp: #25d366; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--light); color: var(--dark); line-height: 1.6; }
+    .container { width: 85%; max-width: 1200px; margin: auto; }
+    header { background: var(--secondary); color: white; padding: 20px 0; border-bottom: 4px solid var(--primary); position: sticky; top: 0; z-index: 1000; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; }
+    #branding h1 { font-size: 28px; font-weight: 900; }
+    .highlight { color: var(--primary); }
+    .nav-menu { display: flex; list-style: none; align-items: center; }
+    .nav-menu li { padding: 0 15px; }
+    .nav-menu a { color: white; text-decoration: none; text-transform: uppercase; font-size: 14px; font-weight: 600; }
+    .nav-menu a:hover, .nav-menu li.current a { color: var(--primary); }
+    .hamburger { display: none; cursor: pointer; font-size: 24px; color: white; }
+    
+    .services-list { padding: 60px 0; display: flex; flex-direction: column; gap: 20px; }
+    .service-card { background: white; padding: 30px; border-radius: 12px; border-left: 6px solid var(--primary); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+    .service-card h3 { color: var(--secondary); font-size: 24px; margin-bottom: 10px; }
+
+    .whatsapp-btn { position: fixed; bottom: 25px; right: 25px; background-color: var(--whatsapp); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 32px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 10000; text-decoration: none; }
+    footer { background: var(--dark); color: white; text-align: center; padding: 25px; border-top: 4px solid var(--primary); }
+
+    @media(max-width: 768px) {
+      .hamburger { display: block; }
+      .nav-menu { position: fixed; left: -100%; top: 73px; flex-direction: column; background-color: var(--secondary); width: 100%; text-align: center; transition: 0.3s; padding: 20px 0; }
+      .nav-menu.active { left: 0; }
+      .nav-menu li { margin: 15px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div id="branding"><h1><span class="highlight">Bill</span> Agalla</h1></div>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="current"><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="services-list container">
+    <div class="service-card">
+      <h3>Custom Web Development</h3>
+      <p>Building high-performing, secure, and fully responsive websites tailored specifically to your business goals.</p>
+    </div>
+    <div class="service-card">
+      <h3>UI/UX & Mobile-First Design</h3>
+      <p>Designing modern user interfaces that ensure smooth, engaging user experiences across smartphones, tablets, and desktops.</p>
+    </div>
+    <div class="service-card">
+      <h3>Brand Identity & Graphics</h3>
+      <p>Creating logos, brand assets, and high-impact digital promotional graphics to strengthen your online visibility.</p>
+    </div>
+  </section>
+
+  <a href="https://wa.me/254141375402?text=Hello%20Bill,%20I%20would%20like%20to%20inquire%20about%20your%20web%20design%20services." class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <footer><p>Bill Agalla Web Solutions, Copyright &copy; 2026 | Designed with ❤️ in Kenya</p></footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', () => { navMenu.classList.toggle('active'); });
+  </script>
+</body>
+</html>
