@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bill Agalla - Professional Web Design & Digital Services">
+  <meta name="keywords" content="web design, Bill Agalla, affordable web design, Kenya">
+  <meta name="author" content="Bill Agalla">
+  <title>Bill Agalla | Creative Web Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --secondary: #1a1a2e;
+      --accent: #00d4ff;
+      --light: #f8f9fa;
+      --dark: #0f0f1e;
+      --whatsapp: #25d366;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* HEADER & NAVBAR */
+    header {
+      background: var(--secondary);
+      color: white;
+      padding: 20px 0;
+      border-bottom: 4px solid var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    #branding h1 {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .highlight {
+      color: var(--primary);
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-menu li {
+      padding: 0 15px;
+    }
+
+    .nav-menu a {
+      color: white;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .nav-menu a:hover, .nav-menu li.current a {
+      color: var(--primary);
+    }
+
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      font-size: 24px;
+      color: white;
+    }
+
+    /* SHOWCASE */
+    #showcase {
+      min-height: 450px;
+      background: linear-gradient(135deg, rgba(26,26,46,0.9), rgba(255,107,0,0.8)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 0;
+    }
+
+    #showcase h1 {
+      font-size: 52px;
+      font-weight: 900;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    #showcase p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 14px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(255,107,0,0.4);
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,212,255,0.4);
+    }
+
+    /* NEWSLETTER */
+    #newsletter {
+      background: var(--secondary);
+      color: white;
+      padding: 30px 0;
+    }
+
+    .newsletter-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    #newsletter h1 {
+      font-size: 24px;
+    }
+
+    #newsletter form {
+      display: flex;
+      gap: 10px;
+    }
+
+    #newsletter input[type="email"] {
+      padding: 12px;
+      width: 280px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .button_1 {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .button_1:hover {
+      background: var(--accent);
+    }
+
+    /* BOXES */
+    #boxes {
+      padding: 60px 0;
+    }
+
+    .box-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    #boxes .box {
+      flex: 1;
+      min-width: 280px;
+      padding: 30px 20px;
+      text-align: center;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: all 0.4s;
+      border-top: 4px solid var(--primary);
+    }
+
+    #boxes .box:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 15px 35px rgba(255,107,0,0.2);
+    }
+
+    #boxes .box img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+
+    #boxes .box h3 {
+      color: var(--secondary);
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    /* WHATSAPP FLOAT BUTTON */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: var(--whatsapp);
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 10000;
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-decoration: none;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      border-top: 4px solid var(--primary);
+    }
+
+    /* RESPONSIVE HAMBURGER MENU */
+    @media(max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 73px;
+        flex-direction: column;
+        background-color: var(--secondary);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+        padding: 20px 0;
+      }
+
+      .nav-menu.active {
+        left: 0;
+      }
+
+      .nav-menu li {
+        margin: 15px 0;
+      }
+
+      #showcase h1 { font-size: 32px; }
+
+      .newsletter-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+      }
+
+      #newsletter form {
+        width: 100%;
+        flex-direction: column;
+      }
+
+      #newsletter input[type="email"] {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div id="branding">
+        <h1><span class="highlight">Bill</span> Agalla</h1>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="current"><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="showcase">
+    <div class="container">
+      <h1>Creative Web Design That Converts</h1>
+      <p>I build affordable, professional websites for businesses, artists & brands in Kenya. Let’s make your brand stand out online.</p>
+      <a href="contact.html" class="btn">Hire Me Today</a>
+    </div>
+  </section>
+
+  <section id="newsletter">
+    <div class="container newsletter-content">
+      <h1>Get Free Web Tips</h1>
+      <form>
+        <input type="email" placeholder="Enter Your Email..." required>
+        <button type="submit" class="button_1">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="boxes">
+    <div class="container box-container">
+      <div class="box">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+        <h3>Web Development</h3>
+        <p>Clean, fast & responsive websites using HTML5, CSS3 & JavaScript. Mobile-friendly guaranteed.</p>
+      </div>
+      <div class="box">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+        <h3>UI/UX Design</h3>
+        <p>Beautiful designs that your customers will love. Modern layouts with smooth user experience.</p>
+      </div>
+      <div class="box">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Graphics">
+        <h3>Brand & Graphics</h3>
+        <p>Logos, posters, social media graphics. I make your brand look pro on all platforms.</p>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/254141375402?text=Hello%20Bill,%20I%20would%20like%20to%20inquire%20about%20your%20web%20design%20services." class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <footer>
+    <p>Bill Agalla Web Solutions, Copyright &copy; 2026 | Designed with ❤️ in Kenya</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      const icon = hamburger.querySelector('i');
+      if(navMenu.classList.contains('active')){
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-times');
+      } else {
+        icon.classList.remove('fa-times');
+        icon.classList.add('fa-bars');
+      }
+    });
+  </script>
+</body>
+</html>
